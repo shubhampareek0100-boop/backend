@@ -2,7 +2,7 @@
   "name": "ending",
   "version": "1.0.0",
   "description": "AB COMPLETE HOKE HI RAHGEA",
-  "main": "index.js",
+  "main": "A.js",
   "scripts": {
     "start": "node A.js"
   },
